@@ -1,0 +1,16 @@
+pub mod accounts;
+pub mod authentication;
+pub mod cosmetics;
+pub mod discord_rpc;
+pub mod hud;
+pub mod loaders;
+pub mod minecraft;
+pub mod mods;
+pub mod onboarding;
+pub mod performance;
+pub mod profiles;
+pub mod resource_packs;
+pub mod servers;
+pub mod settings;
+pub mod shaders;
+pub mod versions;

@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #08090e;
+  background-image:
+    radial-gradient(circle at 18% 0%, rgba(139, 92, 246, 0.12), transparent 38%),
+    radial-gradient(circle at 82% 8%, rgba(6, 182, 212, 0.08), transparent 35%),
+    linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+  color: #f1f5f9;
+  overflow: hidden;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.eclipse-glass {
+  background: rgba(13, 16, 25, 0.86);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.eclipse-surface {
+  background: #0d1019;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.eclipse-card {
+  background: rgba(16, 20, 31, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  transition: border-color 150ms ease, background-color 150ms ease, transform 150ms ease;
+}
+
+.eclipse-card:hover {
+  border-color: rgba(139, 92, 246, 0.45);
+  background: rgba(20, 25, 39, 0.92);
+}
+
+.eclipse-btn-primary {
+  background: linear-gradient(135deg, #8b5cf6 0%, #3b82f6 52%, #06b6d4 100%);
+  color: #ffffff;
+  transition: transform 140ms ease, filter 140ms ease, box-shadow 140ms ease;
+}
+
+.eclipse-btn-primary:hover:not(:disabled) {
+  filter: brightness(1.09);
+  box-shadow: 0 0 28px rgba(139, 92, 246, 0.48);
+}
+
+.eclipse-btn-primary:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+.eclipse-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.eclipse-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.eclipse-scroll::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+}
+
+.eclipse-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(6, 182, 212, 0.5);
+}

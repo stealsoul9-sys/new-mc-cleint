@@ -1,0 +1,10 @@
+pub mod curseforge;
+pub mod dependency_resolver;
+pub mod discord_service;
+pub mod download_manager;
+pub mod java_manager;
+pub mod minecraft_installer;
+pub mod modrinth;
+pub mod offline_manager;
+pub mod performance_detector;
+pub mod server_discovery;

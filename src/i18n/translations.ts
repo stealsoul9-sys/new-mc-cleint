@@ -1,0 +1,173 @@
+export type LangCode = "en" | "si" | "ta" | "es" | "fr" | "de" | "pt";
+
+export interface LangStrings {
+  label: string;
+  tagline: string;
+  getStarted: string;
+  alreadyHaveAccount: string;
+  navHome: string;
+  navPlay: string;
+  navVersions: string;
+  navMods: string;
+  navResourcePacks: string;
+  navShaders: string;
+  navModpacks: string;
+  navMultiplayer: string;
+  navCosmetics: string;
+  navHudEditor: string;
+  navAccounts: string;
+  navSettings: string;
+  onlineMode: string;
+  offlineMode: string;
+  readyTitle: string;
+}
+
+export const LANGUAGES: Record<LangCode, LangStrings> = {
+  en: {
+    label: "English",
+    tagline: "Your Minecraft. Your Experience.",
+    getStarted: "Get Started",
+    alreadyHaveAccount: "Already have an account? Sign in.",
+    navHome: "Home",
+    navPlay: "Play",
+    navVersions: "Versions",
+    navMods: "Mod Library",
+    navResourcePacks: "Resource Packs",
+    navShaders: "Shaders",
+    navModpacks: "Modpacks",
+    navMultiplayer: "Multiplayer",
+    navCosmetics: "Cosmetics",
+    navHudEditor: "HUD & Modules",
+    navAccounts: "Accounts",
+    navSettings: "Settings",
+    onlineMode: "Online Mode",
+    offlineMode: "Offline Mode",
+    readyTitle: "You're ready. Welcome to Eclipse.",
+  },
+  si: {
+    label: "සිංහල (Sinhala)",
+    tagline: "ඔබේ Minecraft. ඔබේ අත්දැකීම.",
+    getStarted: "ආරම්භ කරන්න",
+    alreadyHaveAccount: "දැනටමත් ගිණුමක් තිබේද? පිවිසෙන්න.",
+    navHome: "මුල් පිටුව",
+    navPlay: "ක්‍රීඩා කරන්න",
+    navVersions: "අනුවාද",
+    navMods: "මොඩ් පුස්තකාලය",
+    navResourcePacks: "සම්පත් පැකේජ",
+    navShaders: "ෂේඩර්ස්",
+    navModpacks: "මොඩ්පැක්ස්",
+    navMultiplayer: "බහු-ක්‍රීඩක",
+    navCosmetics: "අලංකරණ",
+    navHudEditor: "HUD සංස්කාරකය",
+    navAccounts: "ගිණුම්",
+    navSettings: "සැකසුම්",
+    onlineMode: "ඔන්ලයින් මාදිලිය",
+    offlineMode: "ඕෆ්ලයින් මාදිලිය",
+    readyTitle: "ඔබ සූදානම්. Eclipse වෙත සාදරයෙන් පිළිගනිමු.",
+  },
+  ta: {
+    label: "தமிழ் (Tamil)",
+    tagline: "உங்கள் Minecraft. உங்கள் அனுபவம்.",
+    getStarted: "தொடங்குங்கள்",
+    alreadyHaveAccount: "ஏற்கனவே கணக்கு உள்ளதா? உள்நுழையவும்.",
+    navHome: "முகப்பு",
+    navPlay: "விளையாடு",
+    navVersions: "பதிப்புகள்",
+    navMods: "மாட் நூலகம்",
+    navResourcePacks: "வளத் தொகுப்புகள்",
+    navShaders: "ஷேடர்கள்",
+    navModpacks: "மாட்பேக்குகள்",
+    navMultiplayer: "மல்டிபிளேயர்",
+    navCosmetics: "அலங்காரங்கள்",
+    navHudEditor: "HUD திருத்தி",
+    navAccounts: "கணக்குகள்",
+    navSettings: "அமைப்புகள்",
+    onlineMode: "ஆன்லைன் பயன்முறை",
+    offlineMode: "ஆஃப்லைன் பயன்முறை",
+    readyTitle: "நீங்கள் தயார். Eclipse-க்கு வரவேற்கிறோம்.",
+  },
+  es: {
+    label: "Español",
+    tagline: "Tu Minecraft. Tu Experiencia.",
+    getStarted: "Comenzar",
+    alreadyHaveAccount: "¿Ya tienes una cuenta? Inicia sesión.",
+    navHome: "Inicio",
+    navPlay: "Jugar",
+    navVersions: "Versiones",
+    navMods: "Biblioteca de Mods",
+    navResourcePacks: "Paquetes de Recursos",
+    navShaders: "Shaders",
+    navModpacks: "Modpacks",
+    navMultiplayer: "Multijugador",
+    navCosmetics: "Cosméticos",
+    navHudEditor: "Editor HUD",
+    navAccounts: "Cuentas",
+    navSettings: "Ajustes",
+    onlineMode: "Modo en línea",
+    offlineMode: "Modo sin conexión",
+    readyTitle: "Estás listo. Bienvenido a Eclipse.",
+  },
+  fr: {
+    label: "Français",
+    tagline: "Votre Minecraft. Votre Expérience.",
+    getStarted: "Commencer",
+    alreadyHaveAccount: "Vous avez déjà un compte ? Connectez-vous.",
+    navHome: "Accueil",
+    navPlay: "Jouer",
+    navVersions: "Versions",
+    navMods: "Bibliothèque de Mods",
+    navResourcePacks: "Packs de Ressources",
+    navShaders: "Shaders",
+    navModpacks: "Modpacks",
+    navMultiplayer: "Multijoueur",
+    navCosmetics: "Cosmétiques",
+    navHudEditor: "Éditeur HUD",
+    navAccounts: "Comptes",
+    navSettings: "Paramètres",
+    onlineMode: "Mode en ligne",
+    offlineMode: "Mode hors ligne",
+    readyTitle: "Vous êtes prêt. Bienvenue sur Eclipse.",
+  },
+  de: {
+    label: "Deutsch",
+    tagline: "Dein Minecraft. Dein Erlebnis.",
+    getStarted: "Loslegen",
+    alreadyHaveAccount: "Bereits ein Konto? Anmelden.",
+    navHome: "Start",
+    navPlay: "Spielen",
+    navVersions: "Versionen",
+    navMods: "Mod-Bibliothek",
+    navResourcePacks: "Ressourcenpakete",
+    navShaders: "Shader",
+    navModpacks: "Modpacks",
+    navMultiplayer: "Mehrspieler",
+    navCosmetics: "Kosmetik",
+    navHudEditor: "HUD-Editor",
+    navAccounts: "Konten",
+    navSettings: "Einstellungen",
+    onlineMode: "Onlinemodus",
+    offlineMode: "Offlinemodus",
+    readyTitle: "Alles bereit. Willkommen bei Eclipse.",
+  },
+  pt: {
+    label: "Português",
+    tagline: "Seu Minecraft. Sua Experiência.",
+    getStarted: "Começar",
+    alreadyHaveAccount: "Já tem uma conta? Entrar.",
+    navHome: "Início",
+    navPlay: "Jogar",
+    navVersions: "Versões",
+    navMods: "Biblioteca de Mods",
+    navResourcePacks: "Pacotes de Recursos",
+    navShaders: "Shaders",
+    navModpacks: "Modpacks",
+    navMultiplayer: "Multijogador",
+    navCosmetics: "Cosméticos",
+    navHudEditor: "Editor HUD",
+    navAccounts: "Contas",
+    navSettings: "Configurações",
+    onlineMode: "Modo Online",
+    offlineMode: "Modo Offline",
+    readyTitle: "Tudo pronto. Bem-vindo ao Eclipse.",
+  },
+};

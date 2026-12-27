@@ -1,0 +1,50 @@
+[package]
+name = "eclipse-client"
+version = "1.0.0"
+description = "Eclipse Client — FPS-focused Minecraft desktop client and launcher"
+authors = ["Eclipse Client"]
+edition = "2021"
+
+[lib]
+name = "eclipse_client_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-opener = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "stream", "rustls-tls"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+keyring = "3"
+sysinfo = "0.33"
+sha1 = "0.10"
+sha2 = "0.10"
+hex = "0.4"
+futures-util = "0.3"
+uuid = { version = "1", features = ["v4", "v3"] }
+chrono = { version = "0.4", features = ["serde"] }
+directories = "5"
+zip = "2"
+walkdir = "2"
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+base64 = "0.22"
+dotenvy = "0.15"
+urlencoding = "2"
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true
